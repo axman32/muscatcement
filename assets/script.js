@@ -8,7 +8,7 @@ const SITE = {
   phoneTel:     '+96896031963',       // digits with country code, used for tap-to-call
   whatsapp:     '96896031963',        // digits only, country code first, no + sign
   email:        'muscatcementproducts@gmail.com',
-  address:      'Muscat, Sultanate of Oman',
+  address:      'PO Box 132, Fanja, Muscat, Sultanate of Oman',
 
   // Quote form delivery.
   // Leave web3formsKey empty and the form opens WhatsApp with the request pre-filled.
