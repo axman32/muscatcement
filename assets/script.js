@@ -3,11 +3,11 @@
    >>> EDIT THE SETTINGS BELOW — everything else updates itself <<<
    ========================================================= */
 const SITE = {
-  // >>> PLACEHOLDERS: replace with Muscat Cement Products' real details <<<
-  phoneDisplay: '+968 0000 0000',
-  phoneTel:     '+9680000000',       // digits with country code, used for tap-to-call
-  whatsapp:     '9680000000',        // digits only, country code first, no + sign
-  email:        'info@yourdomain.com',
+  // Contact details. Phone and WhatsApp share one number for now; the address is still general.
+  phoneDisplay: '+968 9603 1963',
+  phoneTel:     '+96896031963',       // digits with country code, used for tap-to-call
+  whatsapp:     '96896031963',        // digits only, country code first, no + sign
+  email:        'muscatcementproducts@gmail.com',
   address:      'Muscat, Sultanate of Oman',
 
   // Quote form delivery.

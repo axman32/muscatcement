@@ -429,3 +429,5 @@ dialog::backdrop{background:rgba(7,28,44,.66);backdrop-filter:blur(4px)}
 .credits{font-size:.78rem;opacity:.7;max-width:56ch}
 .hero-frame img{object-position:center 40%}
 .pd-grid img{aspect-ratio:4/3.2}
+
+.spec-note{font-size:.82rem;color:var(--muted);margin:10px 0 18px}
